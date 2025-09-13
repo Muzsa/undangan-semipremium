@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Musa & Desy — Undangan Premium</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+  <!-- Local stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating sparkle canvas (z-index top) -->
+  <canvas id="sparkleCanvas" aria-hidden="true"></canvas>
+
+  <!-- Floating leaves container -->
+  <div id="leaves" aria-hidden="true"></div>
+
+  <!-- HERO -->
+  <header id="hero" class="hero" role="banner">
+    <div class="overlay"></div>
+    <div class="hero-inner">
+      <img class="hero-portrait" src="https://i.postimg.cc/QdS1VDb5/1757260300411.png" alt="Musa & Desy">
+      <h1 class="hero-name">Musa <span class="amp">&amp;</span> Desy</h1>
+      <p class="hero-sub">Kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia kami</p>
+
+      <div class="countdown" role="timer" aria-live="polite">
+        <div class="count-item"><span id="days">0</span><small>Hari</small></div>
+        <div class="count-item"><span id="hours">0</span><small>Jam</small></div>
+        <div class="count-item"><span id="minutes">0</span><small>Menit</small></div>
+        <div class="count-item"><span id="seconds">0</span><small>Detik</small></div>
+      </div>
+
+      <p class="hero-date">20 Desember 2025 • Blitar</p>
+
+      <nav class="hero-actions" aria-label="Aksi">
+        <a href="#story" class="btn btn-primary">Cerita Kami</a>
+        <a href="#acara" class="btn btn-outline">Detail Acara</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- STORY -->
+  <section id="story" class="section">
+    <div class="container card">
+      <h2 class="title">Our Love Story</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time>2019</time>
+          <h3>Pertemuan</h3>
+          <p>Awal yang sederhana, secangkir kopi, dan tawa yang tak terlupakan.</p>
+        </div>
+        <div class="timeline-item">
+          <time>2021</time>
+          <h3>Perjalanan</h3>
+          <p>Bersama menapaki hari, saling mendukung dalam suka dan duka.</p>
+        </div>
+        <div class="timeline-item">
+          <time>2024</time>
+          <h3>Lamar</h3>
+          <p>Sebuah janji untuk membangun keluarga penuh berkah.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section">
+    <div class="container card">
+      <h2 class="title">Galeri</h2>
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="https://i.postimg.cc/QdS1VDb5/1757260300411.png" alt="Foto 1"></div>
+          <div class="swiper-slide"><img src="https://i.postimg.cc/QdS1VDb5/1757260300411.png" alt="Foto 2"></div>
+          <div class="swiper-slide"><img src="https://i.postimg.cc/QdS1VDb5/1757260300411.png" alt="Foto 3"></div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev" aria-label="Sebelumnya"></div>
+        <div class="swiper-button-next" aria-label="Selanjutnya"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GIFT -->
+  <section id="gift" class="section">
+    <div class="container card">
+      <h2 class="title">Wedding Gift</h2>
+      <p>Doa restu adalah yang utama. Untuk yang ingin memberi tanda kasih, kami sediakan rekening/e-wallet:</p>
+      <div class="gift-grid">
+        <div class="gift">
+          <h3>BCA</h3>
+          <p class="gift-number">1234567890</p>
+          <button class="btn" data-copy="1234567890">Salin</button>
+        </div>
+        <div class="gift">
+          <h3>DANA</h3>
+          <p class="gift-number">081234567890</p>
+          <button class="btn" data-copy="081234567890">Salin</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp" class="section">
+    <div class="container card">
+      <h2 class="title">Konfirmasi Kehadiran</h2>
+      <form id="formRSVP" class="rsvp-form">
+        <input name="nama" placeholder="Nama lengkap" required>
+        <input name="telp" placeholder="Nomor WhatsApp (08...)" required>
+        <select name="status" required>
+          <option value="Hadir">Hadir</option>
+          <option value="Tidak Hadir">Tidak Hadir</option>
+          <option value="Belum Pasti">Belum Pasti</option>
+        </select>
+        <textarea name="pesan" rows="3" placeholder="Ucapan / catatan (opsional)"></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Kirim via WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing">
+    <div class="container">
+      <h2 class="closing-title">Terima kasih atas doa & kehadiran Anda</h2>
+      <p class="closing-sub">Musa & Desy • 20 Desember 2025</p>
+    </div>
+  </section>
+
+  <!-- Music control (floating) -->
+  <div id="musicControl" class="music-control" aria-hidden="false">
+    <audio id="bgMusic" loop preload="none">
+      <!-- romantis royalty-free (ganti jika perlu) -->
+      <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+    </audio>
+    <button id="musicToggle" class="music-btn" aria-pressed="false" aria-label="Toggle musik">▶</button>
+  </div>
+
+  <!-- Swiper script -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Local script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
